@@ -1,0 +1,2 @@
+xử lý lỗi tạo crawler: https://www.reddit.com/r/aws/comments/zx8sa3/creating_glue_crawler_account_x_is_denied_access/?tl=vi
+    --> tạo 1 instance EC2 một lúc, aws sẽ gửi mail về -> fix thành công!
